@@ -1,0 +1,37 @@
+/* Static stone pages (scripts/stones). The app's colours and display font; no JavaScript. */
+@font-face { font-family: "Cormorant Garamond"; font-weight: 600; font-style: normal; font-display: swap; src: url(cormorant-garamond-latin-600-normal.woff2) format("woff2"); }
+@font-face { font-family: "Cormorant Garamond"; font-weight: 500; font-style: italic; font-display: swap; src: url(cormorant-garamond-latin-500-italic.woff2) format("woff2"); }
+:root { --bg: #141214; --paper: #1f1c1e; --ink: #fdfcf2; --ink-2: rgba(253,252,242,.82); --ink-3: rgba(253,252,242,.6); --line: rgba(253,252,242,.14);
+  --display: "Cormorant Garamond", Georgia, "Times New Roman", serif; --body: system-ui, -apple-system, "Segoe UI", sans-serif; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 17px/1.65 var(--body); }
+a { color: var(--ink); text-underline-offset: 3px; }
+.top { max-width: 980px; margin: 0 auto; padding: 10px 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.logo img { height: 44px; width: auto; display: block; }
+.top nav a { color: var(--ink-2); text-decoration: none; padding: 10px 8px; font-size: 15px; }
+main { max-width: 760px; margin: 0 auto; padding: 8px 18px 40px; }
+h1, h2 { font-family: var(--display); font-weight: 600; line-height: 1.1; margin: .6em 0 .35em; }
+h1 { font-size: clamp(40px, 8vw, 60px); }
+h2 { font-size: 28px; }
+.crumbs { color: var(--ink-3); font-size: 14px; }
+.crumbs a { color: var(--ink-3); }
+.kw { color: var(--ink-2); letter-spacing: .02em; margin-top: 0; }
+.photo { display: block; width: min(100%, 420px); height: auto; aspect-ratio: 1; border-radius: 50%; margin: 18px auto; }
+.headline { font-family: var(--display); font-style: italic; font-weight: 500; font-size: 28px; line-height: 1.25; }
+.lead { color: var(--ink-2); }
+article p, article li { color: var(--ink-2); }
+article ul { padding-inline-start: 1.2em; }
+.cta { background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 6px 22px 12px; margin: 28px 0; }
+.btn { display: inline-block; background: var(--ink); color: var(--bg); text-decoration: none; font-weight: 600; padding: 12px 22px; border-radius: 999px; }
+.muted { color: var(--ink-3); font-size: 15px; }
+.grid { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 18px; }
+.grid a { display: flex; flex-direction: column; align-items: center; text-align: center; text-decoration: none; gap: 4px; }
+.grid img { width: 100%; max-width: 140px; height: auto; aspect-ratio: 1; border-radius: 50%; }
+.grid .n { font-family: var(--display); font-weight: 600; font-size: 22px; }
+.grid .l { color: var(--ink-2); font-size: 15px; }
+h1 .local { display: block; font-family: var(--body); font-weight: 400; font-size: 20px; color: var(--ink-2); margin-top: 8px; }
+.grid .k { color: var(--ink-3); font-size: 13px; }
+footer { max-width: 980px; margin: 0 auto; padding: 20px 18px 40px; border-top: 1px solid var(--line); color: var(--ink-3); font-size: 14px; }
+footer a { color: var(--ink-2); }
+.langs ul { list-style: none; padding: 0; margin: 0 0 8px; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.langs [aria-current] { color: var(--ink); font-weight: 600; }
